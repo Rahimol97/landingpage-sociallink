@@ -7,5 +7,5 @@ export default defineConfig({
   plugins: [
     react()
     ,tailwindcss()],
-     base: '/sociallink_landingpage/',
+     base: '/landingpage-sociallink/',
 })
